@@ -2,7 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/eudr-geojson-validator.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/ppwr-empty-space-calculator.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/eu-ai-act-art50-iptc-checker.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/swissdamed-eudamed-udi-validator.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/france-ademe-syderep-epr-idu-checker.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/peppol-en16931-facturx-validator.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.9</priority>
   </url>
 </urlset>

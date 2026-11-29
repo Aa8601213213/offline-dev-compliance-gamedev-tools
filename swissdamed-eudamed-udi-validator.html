@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Swissmedic Swissdamed & EU EUDAMED UDI GTIN-14 Check-Digit & XML Sanitizer Pre-Checker</title>
+<meta name="description" content="Verify GS1 GTIN-14 / Basic UDI-DI Mod-10 check digits, calculate Swissmedic CHF 200 + CHF 20/UDI annual fees, and split >300-UDI EUDAMED XML exports into Swissdamed chunks.">
+<link rel="canonical" href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/swissdamed-eudamed-udi-validator.html">
+<meta property="og:title" content="Free Swissmedic Swissdamed & EU EUDAMED UDI GTIN-14 Check-Digit & XML Sanitizer Pre-Checker">
+<meta property="og:description" content="Verify GS1 GTIN-14 / Basic UDI-DI Mod-10 check digits, calculate Swissmedic CHF 200 + CHF 20/UDI annual fees, and split >300-UDI EUDAMED XML exports into Swissdamed chunks.">
+<meta property="og:url" content="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/swissdamed-eudamed-udi-validator.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Swissmedic Swissdamed (Dec 31, 2026) & EU EUDAMED UDI-DI Check & XML Sanitizer", "applicationCategory": "BusinessApplication", "operatingSystem": "All (100% Offline Browser HTML5 + Excel)", "url": "https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/swissdamed-eudamed-udi-validator.html", "offers": {"@type": "Offer", "price": "34.00", "priceCurrency": "USD", "url": "https://yjynkiaw.itch.io/eu-einvoicing-ubl-facturx-validator/purchase"}}</script>
+<style>
+  body { margin:0; background:#070b14; color:#f8fafc; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.65; }
+  .wrap { max-width:900px; margin:0 auto; padding:36px 20px 68px; }
+  .box { background:#0f172a; border:1px solid #1e293b; border-radius:16px; padding:28px; }
+  h1 { font-size:26px; margin:8px 0 10px; line-height:1.3; }
+  h2 { font-size:18px; margin:22px 0 8px; color:#38bdf8; }
+  p, li { color:#cbd5e1; font-size:14.8px; }
+  label { font-size:12.5px; color:#94a3b8; font-weight:700; display:block; }
+  .res { background:#060a12; border:1px dashed #334155; border-radius:10px; padding:12px 14px; font-size:13.5px; color:#f1f5f9; }
+  .tag { display:inline-block; background:rgba(16,185,129,0.15); color:#34d399; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:999px; }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:9px; font-weight:800; text-decoration:none; font-size:14px; }
+  .btn-primary { background:#10b981; color:#03221c; }
+  .btn-sec { background:#2563eb; color:#fff; }
+  .btn-ghost { background:#162033; color:#cbd5e1; border:1px solid #334155; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;"><a href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/" style="background:#16223b;color:#93c5fd;padding:5px 11px;border-radius:999px;font-size:12px;text-decoration:none;font-weight:700;">&larr; All 8 Self-Test Tools</a><a href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/eudr-geojson-validator.html" style="background:#131e35;color:#cbd5e1;border:1px solid #293b5f;padding:5px 11px;border-radius:999px;font-size:12px;text-decoration:none;">EUDR GeoJSON</a><a href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/ppwr-empty-space-calculator.html" style="background:#131e35;color:#cbd5e1;border:1px solid #293b5f;padding:5px 11px;border-radius:999px;font-size:12px;text-decoration:none;">PPWR 50% Void</a><a href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/eu-ai-act-art50-iptc-checker.html" style="background:#131e35;color:#cbd5e1;border:1px solid #293b5f;padding:5px 11px;border-radius:999px;font-size:12px;text-decoration:none;">EU AI Act Art. 50</a><a href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/swissdamed-eudamed-udi-validator.html" style="background:#131e35;color:#cbd5e1;border:1px solid #293b5f;padding:5px 11px;border-radius:999px;font-size:12px;text-decoration:none;">Swissdamed & EUDAMED</a><a href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/france-ademe-syderep-epr-idu-checker.html" style="background:#131e35;color:#cbd5e1;border:1px solid #293b5f;padding:5px 11px;border-radius:999px;font-size:12px;text-decoration:none;">France EPR IDU</a><a href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/peppol-en16931-facturx-validator.html" style="background:#131e35;color:#cbd5e1;border:1px solid #293b5f;padding:5px 11px;border-radius:999px;font-size:12px;text-decoration:none;">Peppol & Factur-X</a></div>
+  <div class="box">
+    <span class="tag">100% AIR-GAPPED OFFLINE SUITE &bull; ZERO-LOGIN BROWSER SELF-TEST</span>
+    <h1>Swissmedic Swissdamed (Dec 31, 2026) & EU EUDAMED UDI-DI Check & XML Sanitizer</h1>
+    <p>Verify GS1 GTIN-14 / Basic UDI-DI Mod-10 check digits, calculate Swissmedic CHF 200 + CHF 20/UDI annual fees, and split >300-UDI EUDAMED XML exports into Swissdamed chunks.</p>
+    <h2>⚡ Instant Client-Side Compliance Pre-Check (Zero Data Upload)</h2>
+    
+        <label>14-Digit GS1 GTIN-14 UDI-DI &amp; Active Swiss UDI Count</label>
+        <div style="display:grid;grid-template-columns:1.2fr 0.8fr;gap:10px;margin:6px 0 10px;">
+          <input id="w1" value="07612345678905" oninput="runW()" style="background:#060a12;color:#f8fafc;border:1px solid #334155;border-radius:8px;padding:9px;">
+          <input id="w2" type="number" value="420" min="1" oninput="runW()" style="background:#060a12;color:#f8fafc;border:1px solid #334155;border-radius:8px;padding:9px;">
+        </div>
+        <div id="wOut" class="res"></div>
+        <script>
+        function runW(){
+          const d=(document.getElementById('w1').value||'').replace(/\D/g,'');
+          const cnt=parseInt(document.getElementById('w2').value)||1;
+          let ok=false, exp='?';
+          if(d.length===14){
+            let s=0; for(let i=0;i<13;i++){ s+=parseInt(d[i])*(i%2===0?3:1); }
+            exp=String((10-(s%10))%10); ok=(d[13]===exp);
+          }
+          const chunks=Math.ceil(cnt/300);
+          const fee=200+cnt*20;
+          document.getElementById('wOut').innerHTML = (d.length===14?(ok?'✅ Valid GS1 GTIN-14 Check Digit ('+exp+')':'❌ Invalid Check Digit (expected '+exp+')'):'⚠️ Enter 14 digits') + ' &bull; Swissdamed XML Batches (&le;300): <strong>'+chunks+'</strong> &bull; Est. Fee: <strong>CHF '+fee.toLocaleString()+'</strong>.<br><a href="https://yjynkiaw.itch.io/eu-einvoicing-ubl-facturx-validator/purchase" target="_blank" rel="noopener" style="color:#34d399;font-weight:800;">&rarr; Get Offline Swissdamed XML Splitter + EUDAMED Art. 10a Bundle on itch.io</a>';
+        }
+        runW();
+        </script>
+        
+    <h2>Included in the Full Offline Pro Download</h2>
+    <ul>
+      <li>Validates 14-digit GS1 GTIN Mod-10 check digits and Basic UDI-DI / MDR Art. 10a 6-month interruption lead-time calendars.</li>
+<li>Strips EU-only EUDAMED XML namespaces and splits >300-record UDI payloads for Swissdamed M2M/UI import.</li>
+<li>Bundled 4-in-1 with EN 16931 Factur-X/UBL 2.1 validator & Peppol BIS 3.0 check-digit engine.</li>
+    </ul>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://yjynkiaw.itch.io/eu-einvoicing-ubl-facturx-validator/purchase" target="_blank" rel="noopener">⚡ Instant Checkout on itch.io (-30% Sale)</a>
+      <a class="btn btn-sec" href="https://aa8601213213.github.io/offline-dev-compliance-gamedev-tools/#sandbox-swissdamed">Open All 8 Interactive Checkers &rarr;</a>
+      <a class="btn btn-ghost" href="https://yjynkiaw.itch.io/eu-einvoicing-ubl-facturx-validator" target="_blank" rel="noopener">Full Specs on yjynkiaw.itch.io</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
